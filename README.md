@@ -10,5 +10,5 @@ Naudojant šiuos kintamuosius atlikta analizė, kuri apima duoto šilumos siurbl
 Kaip matoma „Excel“ failo „cop cal“ lape, naudingumo koeficientui apskaičiuoti prireikė integravimo, todėl buvo pritaikytos matematinės analizės žinios.
 
 Tarptautinėje komandoje atliekant šį projektą buvo pritaikyta nemažai statistinių metodų. Visų pirma, reikėjo išsiaiškinti, kokie kintamųjų tipai, kiek unikalių reikšmių turi kiekvienas stulpelis, kiek iš jų yra diskrečių ir kiek - tolydžių. \
-Toliau pritaikyti aprašomoji statistika: apskaičiuotos kiekvieno skaitinio kintamojo pagrindinės charakteristikos: vidurkiai, dispersijos, standartiniai nuokrypiai, kvantiliai ir t. t. (žr. „Excel“ failo „Descriptive_data“ lapą) Šių skaičių reikia norint nubraižyti svarbių kintamųjų „boxplot“ diagramas.
+Toliau pritaikyti aprašomoji statistika: apskaičiuotos kiekvieno skaitinio kintamojo pagrindinės charakteristikos: vidurkiai, dispersijos, standartiniai nuokrypiai, kvantiliai ir t. t. (žr. „Excel“ failo „Descriptive_data“ lapą) Šių skaičių reikia norint nubraižyti svarbių kintamųjų „boxplot“ diagramas. \
 Taip pat buvo sudaryta visų skaitinių kintamųjų koreliacijų matrica norint išsiaiškinti, kurie kintamieji yra stipriai tiesiškai susiję. Jeigu tokių kintamųjų buvo, jiems sudarytas paprastosios tiesinės regresijos modelis ir įvertinti jo parametrai.
